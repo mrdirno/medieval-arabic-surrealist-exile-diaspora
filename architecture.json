@@ -1,0 +1,77 @@
+{
+  "book_id": "medieval-arabic-surrealist-exile-diaspora",
+  "title": "The Door of Yesterday",
+  "tagline": "In a desert of ground bone and petrified jinn, a woman seeks a gate not to another place, but to a lost and unrecoverable tense.",
+  "target_words": 67899,
+  "actual_words": 67899,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Loss of Coherence",
+    "Memory as Geography",
+    "Exile from Time",
+    "Sentient Landscape"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Whisper of a Million Teeth",
+      "words": 5658
+    },
+    {
+      "ch": 2,
+      "title": "A City-Shaped Cataract",
+      "words": 5658
+    },
+    {
+      "ch": 3,
+      "title": "The Gallery of Unfinished Proofs",
+      "words": 5658
+    },
+    {
+      "ch": 4,
+      "title": "A Suture in the Wounded Landscape",
+      "words": 5658
+    },
+    {
+      "ch": 5,
+      "title": "A Seam in the Rock",
+      "words": 5658
+    },
+    {
+      "ch": 6,
+      "title": "The Light That Defines",
+      "words": 5658
+    },
+    {
+      "ch": 7,
+      "title": "A Syntax of Drips and Creaks",
+      "words": 5658
+    },
+    {
+      "ch": 8,
+      "title": "A Descent Into Syntax",
+      "words": 5658
+    },
+    {
+      "ch": 9,
+      "title": "The Memory of Sound",
+      "words": 5658
+    },
+    {
+      "ch": 10,
+      "title": "The Taste of Stopped Screaming",
+      "words": 5658
+    },
+    {
+      "ch": 11,
+      "title": "The Colour of a Faded Scar",
+      "words": 5658
+    },
+    {
+      "ch": 12,
+      "title": "The Foundational Note of Exile",
+      "words": 5658
+    }
+  ]
+}
